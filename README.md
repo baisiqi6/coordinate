@@ -1,5 +1,7 @@
 # Coordinate
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 面向长期项目和可替换 agent runtime 的确定性 coordination kernel。
 
 Coordinate 提供持久化运行状态、幂等状态转换、消息投递、runner 调度、恢复、审计和 GitHub gate 等机制。它不是一个固定的 AI coordinator，也不拥有产品判断：当前与用户交互、读取状态并决定下一步的人或 agent 才是 **Operator**，并在需要时承担 coordinator 角色。
@@ -260,3 +262,7 @@ control plane 与 deployed copy；不要把本地临时 DB 的结果当作生产
 已结束 phase、旧 handoff/bootstrap、被取代设计和过程证据不保留在当前 README 导航中；需要追溯时
 由私有 canonical 的 task artifact repository 提供。当前行为始终以代码、CLI help、当前架构和
 运行时状态为准。
+
+## 许可证
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。
